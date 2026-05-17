@@ -1,0 +1,17 @@
+global:
+  scrape_interval: 5s # Collect metrics every 5 seconds (Fast for demo)
+  evaluation_interval: 5s
+
+# Rules for Alertmanager
+rule_files:
+  - "alert.rules"
+
+# Scrape configurations
+scrape_configs:
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
+
+  - job_name: 'node-exporter'
+    static_configs:
+      - targets: ['node-exporter:9100']

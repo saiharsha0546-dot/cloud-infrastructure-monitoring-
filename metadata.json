@@ -1,0 +1,8 @@
+{
+  "name": "Cloud Infrastructure Monitoring Pro",
+  "description": "A production-grade monitoring stack with Prometheus, Grafana, and Alertmanager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
